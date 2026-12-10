@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Notes and scratch
+notes/
+
+# Claude local files
+.claude/
+
+# OS-generated files
+.DS_Store
