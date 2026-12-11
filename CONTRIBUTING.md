@@ -4,10 +4,8 @@
 
 You'll need [uv](https://docs.astral.sh/uv/) and git.
 
-<!-- TODO: fill in the clone URL once the repo is on GitHub (setup step 12). -->
-
 ```bash
-git clone https://github.com/<org>/bill-calculator.git
+git clone https://github.com/UNSW-CEEM/bill-calculator.git
 cd bill-calculator
 uv sync                    # create .venv and install the package with the dev tools
 uv run pre-commit install  # run the checks automatically on each commit

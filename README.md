@@ -1,8 +1,6 @@
 # bill-calculator
 
-<!-- TODO: add the CI badge once the repo is on GitHub (setup step 12):
-[![CI](https://github.com/<org>/bill-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/<org>/bill-calculator/actions/workflows/ci.yml)
--->
+[![CI](https://github.com/UNSW-CEEM/bill-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/UNSW-CEEM/bill-calculator/actions/workflows/ci.yml)
 
 Calculates electricity bills and savings for different tariff and consumer energy resource (CER) ownership scenarios.
 
