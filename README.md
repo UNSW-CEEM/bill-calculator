@@ -29,17 +29,17 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, checks and coding 
 ## Contact
 
 <!-- TODO: names, plus email addresses or GitHub handles. -->
-Ellie Kallmier: [e.kallmier@unsw.edu.au](e.kallmier@unsw.edu.au)
+Ellie Kallmier: [e.kallmier@unsw.edu.au](mailto:e.kallmier@unsw.edu.au)
 
 ## Acknowledgements
 
 <!-- TODO: funders (check any grant agreement for required wording or logos), and prior work that this project builds on. Come abck to this and extend as needed!! -->
 The bill-calculator package builds on the [TDA_Python](https://github.com/UNSW-CEEM/TDA_Python) tool, initially developed by the Centre for Energy and Environmental Markets (CEEM) at the University of New South Wales (UNSW).
 
-<!-- TODO: add a note referrign to SunSPOT, eg: and extended by the [SunSPOT](https://solarcalculator.sunspot.org.au/?i=49e6bfe1-4a02-48d4-868a-94218622155b) Solar Savings Calculator tool. ??? -->
+<!-- TODO: add a note referrign to SunSPOT, eg: and extended by the [SunSPOT](https://solarcalculator.sunspot.org.au/) Solar Savings Calculator tool. ??? -->
 
 This work is currently supported by the [NSW Decarb Hub](https://www.decarbhub.au) through their [Electrification and Energy Network Systems](https://www.decarbhub.au/networks/electrification-and-energy-systems-network/) (EESN) CER Tools and Data Enablement Fund.
 
 ## Licence
 
-<!-- TODO: add once the licence is chosen (setup step 10), e.g. "bill-calculator is released under the [MIT License](LICENSE)." -->
+bill-calculator is released under the [BSD 3-Clause License](LICENSE).

@@ -33,7 +33,7 @@ GitHub Actions runs the same pre-commit checks on every push to `main` and every
 
 Add runtime dependencies with `uv add <package>`, and dev tools with `uv add --dev <package>`. Commit `uv.lock` together with `pyproject.toml`.
 
-<!-- TODO: once the licence is chosen (setup step 10), add the rule for dependency licences here. -->
+bill-calculator is BSD-3-Clause licensed, so required dependencies must have permissive licences too, such as MIT, BSD or Apache-2.0. Packages with GPL licences can only be optional extras, which users choose to install separately.
 
 If you upgrade ruff, set the ruff `rev` in `.pre-commit-config.yaml` to the same version.
 

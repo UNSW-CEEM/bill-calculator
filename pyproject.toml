@@ -3,6 +3,8 @@ name = "bill-calculator"
 version = "0.1.0"
 description = "Calculates electricity bills and savings for many different tariff and CER scenarios."
 readme = "README.md"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
 authors = [
     { name = "EllieKallmier", email = "61219730+EllieKallmier@users.noreply.github.com" }
 ]
