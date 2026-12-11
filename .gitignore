@@ -9,11 +9,17 @@ wheels/
 # Virtual environments
 .venv
 
+# Test coverage output (from `pytest --cov`)
+.coverage
+.coverage.*
+htmlcov/
+
 # Notes and scratch
 notes/
 
 # Claude local files
 .claude/
+CLAUDE.local.md
 
 # OS-generated files
 .DS_Store
