@@ -20,3 +20,38 @@ dev = [
     "pytest-cov>=7.1.0",
     "ruff>=0.17.7",
 ]
+
+[tool.ruff.lint]
+select = [
+    "E4", "E7", "E9",   # ruff defaults: small set of pycodestyle errors
+    "F",                # ruff defaults: Pyflakes (undefined names, unused imports, etc.)
+    "I",                # sort and group imports
+    "B",                # flake8-bugbear: common bug patterns
+    "UP",               # pyupgrade: use modern syntax for our min. python version
+    "D",                # pydocstyle: docstrings present and formatted (Google style)
+]
+ignore = [
+    "D107", # Google style documents __init__ args in the class docstring
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D"]
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# -ra: summary at the end of anything that didn't pass (skips, failures, etc.)
+# --strict-markers: error on misspelt markers
+# Coverage is left out of addopts because it can stop VS Code's debugger from
+# pausing at breakpoints in tests. Run `uv run pytest --cov` to see coverage.
+addopts = ["-ra", "--strict-markers"]
+
+[tool.coverage.run]
+source = ["bill_calculator"]
+branch = true  # also checks that both sides of each if/else are run by a test
+
+[tool.coverage.report]
+show_missing = true  # list the line numbers that no test runs
